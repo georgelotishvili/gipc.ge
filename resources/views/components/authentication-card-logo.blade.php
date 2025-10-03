@@ -1,0 +1,1 @@
+<span class="text-4xl font-bold bg-gradient-to-r from-indigo-600 via-red-300 to-blue-700 bg-clip-text text-transparent animated-background !animate-[gradient_5s_ease-in-out_infinite] transition duration-700">GIPC</span>
